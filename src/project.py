@@ -9,7 +9,9 @@ def main():
     running = True
     while running:
         # Parrot game sequence
-
+        for event in pygame.event.get():
+            if event.type == pygame.QUIT:
+                running = False
     pygame.quit()
 
     if __name__ == "__main__":
