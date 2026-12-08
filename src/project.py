@@ -73,6 +73,11 @@ def main():
                 answers[i], True, WHITE
             )
 
+            screen.blit(
+                answer_text,
+                answer_text.get_rect(center=button.center)
+            )
+
         for event in pygame.event.get():
             if event.type == pygame.QUIT:
                 running = False
