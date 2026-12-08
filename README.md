@@ -21,3 +21,8 @@ Finally, the proposal.md file serves as the original information sheet of this p
 
 ## Future Improvements
 There are several opportunities to further develop and expand Guess the Parrot in the future, such as adding more parrot species and creating more questions, which was the original goal of the project. Adding background music and bird chirps would make the game feel more entertaining, and SFX whenever a correct or incorrect answer is pressed would serve as an audio queue for the player to know whether they are making good progress or not.
+
+## Resources used:
+- https://www.youtube.com/watch?si=mLF1NNc4oCd8LK4S&v=blLLtdv4tvo&feature=youtu.be
+- https://www.youtube.com/watch?v=G8MYGDf_9ho
+- https://www.youtube.com/watch?v=16DM5Eem0cI
