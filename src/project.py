@@ -51,7 +51,8 @@ def main():
         screen.blit(title, title.get_rect(center=(960, 90)))
 
         # Render parrot image
-        
+        image_rect = lovebird_img.get_rect(center=(960, 420))
+        screen.blit(lovebird_img, image_rect)
 
         for event in pygame.event.get():
             if event.type == pygame.QUIT:
