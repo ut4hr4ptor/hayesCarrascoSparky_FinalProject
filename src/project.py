@@ -39,6 +39,8 @@ def main():
 
     score = 0
     answered = False
+    feedback = ""
+    
     running = True
     while running:
         # Parrot game sequence
