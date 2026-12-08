@@ -19,7 +19,7 @@ def main():
 
     # Text fonts
     title_font = pygame.font.SysFont("trebuchetms", 75, bold=True)
-    answer_font = pygame.font.SysFont(impact, 45, bold=True)
+    answer_font = pygame.font.SysFont("impact", 45, bold=True)
     feedback_font = pygame.font.SysFont("trebuchetms", 55)
 
 
