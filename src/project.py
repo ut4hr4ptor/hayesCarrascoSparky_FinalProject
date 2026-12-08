@@ -66,8 +66,15 @@ def main():
         screen.fill(WHITE)
 
         # Render title
-        title = title_font.render("GUESS THE PARROT!", True, BLACK)
-        screen.blit(title, title.get_rect(center=(960, 90)))
+        title = title_font.render(
+            "GUESS THE PARROT!", True, BLACK
+            )
+        screen.blit(
+            title,
+            title.get_rect(
+                center=(screen_width // 2, int(screen_height * 0.08))
+            )
+        )
 
         # Render parrot image
         image_rect = lovebird_img.get_rect(center=(960, 370))
