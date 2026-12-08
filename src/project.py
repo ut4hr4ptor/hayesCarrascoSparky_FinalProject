@@ -61,6 +61,7 @@ def main():
         screen.blit(question, question.get_rect(center=(960, 690)))
 
         # Render answer buttons
+        for i, button in enumerate(buttons):
 
         for event in pygame.event.get():
             if event.type == pygame.QUIT:
