@@ -13,6 +13,9 @@ def main():
     WHITE = (255, 255, 255)
     BLACK = (30, 30, 30)
     BLUE = (50, 120, 220)
+    GREEN = (50, 180, 80)
+    RED = (220, 60, 60)
+    GRAY = (180, 180, 180)
     
     lovebird_img = pygame.image.load('lovebird.jpg')
     running = True
