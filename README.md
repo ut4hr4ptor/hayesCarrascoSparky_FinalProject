@@ -1,7 +1,7 @@
 # Guess the Parrot (hayesCarrascoSparky_FinalProject)
 
 ## Demo
-Demo Video:
+Demo Video: https://youtu.be/WeiX2u39uOY?si=9k6z9hiHIeQ4dYJQ
 
 ## GitHub Repository
 GitHub Repo: https://github.com/ut4hr4ptor/hayesCarrascoSparky_FinalProject/
