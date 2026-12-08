@@ -78,6 +78,8 @@ def main():
                 answer_text.get_rect(center=button.center)
             )
 
+        # Render score
+
         for event in pygame.event.get():
             if event.type == pygame.QUIT:
                 running = False
