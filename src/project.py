@@ -26,6 +26,7 @@ def main():
     lovebird_img = pygame.image.load("lovebird.jpg")
     original_width, original_height = lovebird_img.get_size()
     new_height = 600
+    new_width = int(original_width * (new_height / original_height))
 
     # Answer choices
     answers = ["Lovebird", "Conure", "Budgie"]
