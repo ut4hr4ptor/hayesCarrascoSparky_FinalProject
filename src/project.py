@@ -35,9 +35,9 @@ def main():
         pygame.Rect(160, 780, 450, 130),
         pygame.Rect(160, 780, 450, 130),
         pygame.Rect(160, 780, 450, 130),
-
     ]
 
+    score = 0
     running = True
     while running:
         # Parrot game sequence
