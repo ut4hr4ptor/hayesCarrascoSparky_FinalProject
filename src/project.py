@@ -40,10 +40,12 @@ def main():
     score = 0
     answered = False
     feedback = ""
-    
+
     running = True
+    
     while running:
-        # Parrot game sequence
+        screen.fill(WHITE)
+
         for event in pygame.event.get():
             if event.type == pygame.QUIT:
                 running = False
