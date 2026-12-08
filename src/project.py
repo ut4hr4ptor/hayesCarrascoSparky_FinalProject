@@ -85,7 +85,10 @@ def main():
         screen.blit(score_text, (50, 40))
 
         # Render feedback
-        
+        if answered:
+            feedback_text = feedback_font.render(
+                feedback, True, GREEN if feedback.startswith("Correct") else RED
+            )
 
         for event in pygame.event.get():
             if event.type == pygame.QUIT:
