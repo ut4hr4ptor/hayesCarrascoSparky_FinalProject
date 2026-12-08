@@ -24,7 +24,7 @@ def main():
 
     # Parrot image
     lovebird_img = pygame.image.load("lovebird.jpg")
-    lovebird_img = pygame.transform.scale(lovebird_img, (500, 400))
+    original_width, original_height = lovebird_img.get_size()
 
     # Answer choices
     answers = ["Lovebird", "Conure", "Budgie"]
