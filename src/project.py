@@ -109,6 +109,9 @@ def main():
                                 if answers[i] == correct_answer:
                                     feedback = "Correct! This is a Peach-faced Lovebird."
                                     score += 1
+                                else:
+                                    feedback = "Incorrect! Try again later!"
+                                answered = True
     pygame.quit()
 
     if __name__ == "__main__":
