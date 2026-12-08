@@ -58,6 +58,7 @@ def main():
         question = answer_font.render(
             "What species of parrot is this?", True, BLACK
         )
+        screen.blit(question, question.get_rect(center=(960, 690)))
 
         for event in pygame.event.get():
             if event.type == pygame.QUIT:
