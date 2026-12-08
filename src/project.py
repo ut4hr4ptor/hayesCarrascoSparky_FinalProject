@@ -96,9 +96,10 @@ def main():
 
             pygame.display.flip()
 
-        for event in pygame.event.get():
-            if event.type == pygame.QUIT:
-                running = False
+            # Event loop
+            for event in pygame.event.get():
+                if event.type == pygame.QUIT:
+                    running = False
     pygame.quit()
 
     if __name__ == "__main__":
