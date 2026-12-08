@@ -13,4 +13,11 @@ The current version of the game features a Peach-faced Lovebird as its example q
 
 The game's main logic is contained within the src/project.py file. The Python file initiates Pygame, creates the game window, defines the colors and fonts to be displayed, loads and scales the parrot image, and then creates the answer buttons. It also contains the main game loop function, which checks answers, updates the score, and displays feedback.
 
-The lovebird.jpg image file provides the visual content for the game's question
+The lovebird.jpg image file provides the visual content for the game's question. It is an image of the developer's pet peach-faced lovebird.
+
+The requirements.txt file lists what pip add-ons are necessary for the game's functionality.
+
+Finally, the proposal.md file serves as the original information sheet of this project's intended goals and functions.
+
+## Future Improvements
+There are several opportunities to further develop and expand Guess the Parrot in the future, such as adding more parrot species and creating more questions, which was the original goal of the project. Adding background music and bird chirps would make the game feel more entertaining, and SFX whenever a correct or incorrect answer is pressed would serve as an audio queue for the player to know whether they are making good progress or not.
