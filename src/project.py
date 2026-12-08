@@ -7,6 +7,8 @@ def main():
 
     # Settings
     resolution = (1920, 1080)
+    screen = pygame.display.set_mode(resolution)
+    
     lovebird_img = pygame.image.load('lovebird.jpg')
     running = True
     while running:
