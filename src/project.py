@@ -64,6 +64,8 @@ def main():
         for i, button in enumerate(buttons):
             if answered and answers[i] == correct_answer:
                 color = GREEN
+            else:
+                color = BLUE
 
         for event in pygame.event.get():
             if event.type == pygame.QUIT:
