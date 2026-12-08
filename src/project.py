@@ -77,7 +77,9 @@ def main():
         )
 
         # Render parrot image
-        image_rect = lovebird_img.get_rect(center=(960, 370))
+        image_rect = lovebird_img.get_rect(
+            center=(screen_width // 2, int(screen_height * 0.34))
+        )            
         screen.blit(lovebird_img, image_rect)
 
         # Render question
