@@ -6,8 +6,8 @@ def main():
     pygame.display.set_caption("Guess the Parrot")
 
     # Settings
-    resolution = (1920, 1080)
-    screen = pygame.display.set_mode(resolution, pygame.FULLSCREEN)
+    screen = pygame.display.set_mode((0, 0), pygame.FULLSCREEN)
+    screen_width, screen_height = screen.get.size()
     
     # Display colors
     WHITE = (255, 255, 255)
