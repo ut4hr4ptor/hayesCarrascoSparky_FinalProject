@@ -107,9 +107,10 @@ def main():
             )
             screen.blit(
                 feedback_text,
-                feedback_text.get_rect(center=(960, 970))
+                feedback_text.get_rect(
+                    center=(screen_width // 2, int(screen_height * 0.92))
             )
-
+            )
         pygame.display.flip()
 
         # Event loop
