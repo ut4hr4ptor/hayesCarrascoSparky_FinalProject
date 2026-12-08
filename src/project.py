@@ -82,6 +82,7 @@ def main():
         score_text = answer_font.render(
             f"Score: {score}", True, BLACK
         )
+        screen.blit(score_text, (50, 40))
 
         for event in pygame.event.get():
             if event.type == pygame.QUIT:
