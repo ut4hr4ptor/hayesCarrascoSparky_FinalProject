@@ -100,6 +100,10 @@ def main():
             for event in pygame.event.get():
                 if event.type == pygame.QUIT:
                     running = False
+
+                if event.type == pygame.MOUSEBUTTONDOWN and event.button == 1:
+                    if not answered:
+                        for i, button in enumerate(buttons):
     pygame.quit()
 
     if __name__ == "__main__":
