@@ -25,6 +25,9 @@ def main():
     # Parrot image
     lovebird_img = pygame.image.load("lovebird.jpg")
     lovebird_img = pygame.transform.scale(lovebird_img, (500, 400))
+
+    # Answer choices
+
     running = True
     while running:
         # Parrot game sequence
