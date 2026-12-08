@@ -36,11 +36,7 @@ def main():
     correct_answer = "Lovebird"
 
     # Buttons
-    buttons = [
-        pygame.Rect(160, 780, 450, 130),
-        pygame.Rect(735, 780, 450, 130),
-        pygame.Rect(1310, 780, 450, 130),
-    ]
+    button_width = int(screen_width * 0.24)
 
     score = 0
     answered = False
