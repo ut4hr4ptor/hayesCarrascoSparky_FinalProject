@@ -9,6 +9,11 @@ def main():
     resolution = (1920, 1080)
     screen = pygame.display.set_mode(resolution)
     
+    # Display colors
+    WHITE = (255, 255, 255)
+    BLACK = (30, 30, 30)
+    BLUE = (50, 120, 220)
+    
     lovebird_img = pygame.image.load('lovebird.jpg')
     running = True
     while running:
