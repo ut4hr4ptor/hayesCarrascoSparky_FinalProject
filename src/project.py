@@ -43,6 +43,16 @@ def main():
 
     spacing = (screen_width - (3 *button_width)) // 4
 
+    buttons = [
+        pygame.rect(
+            spacing + i *(button_width + spacing),
+            button_y,
+            button_width,
+            button_height
+        )
+        for i in range(3)
+    ]
+
     score = 0
     answered = False
     feedback = ""
