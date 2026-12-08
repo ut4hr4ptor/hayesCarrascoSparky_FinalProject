@@ -18,8 +18,8 @@ def main():
     GRAY = (180, 180, 180)
 
     # Text fonts
-    title_font = pygame.font.SysFont("trebuchetms", 75, bold=True)
-    answer_font = pygame.font.SysFont("impact", 45, bold=True)
+    title_font = pygame.font.SysFont("trebuchetms", 75)
+    answer_font = pygame.font.SysFont("trebuchetms", 45)
     feedback_font = pygame.font.SysFont("trebuchetms", 55)
 
     # Parrot image
