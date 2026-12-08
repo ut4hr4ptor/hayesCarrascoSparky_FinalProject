@@ -47,6 +47,7 @@ def main():
         screen.fill(WHITE)
 
         # Render title
+        title = title_font.render("GUESS THE PARROT!", True, BLACK)
 
         for event in pygame.event.get():
             if event.type == pygame.QUIT:
