@@ -38,6 +38,7 @@ def main():
     ]
 
     score = 0
+    answered = False
     running = True
     while running:
         # Parrot game sequence
