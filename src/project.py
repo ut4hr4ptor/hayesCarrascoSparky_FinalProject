@@ -94,24 +94,24 @@ def main():
                 feedback_text.get_rect(center=(960, 970))
             )
 
-            pygame.display.flip()
+        pygame.display.flip()
 
-            # Event loop
-            for event in pygame.event.get():
-                if event.type == pygame.QUIT:
-                    running = False
+        # Event loop
+        for event in pygame.event.get():
+            if event.type == pygame.QUIT:
+                running = False
 
-                if event.type == pygame.MOUSEBUTTONDOWN and event.button == 1:
-                    if not answered:
-                        for i, button in enumerate(buttons):
-                            if button.collidepoint(event.pos):
+            if event.type == pygame.MOUSEBUTTONDOWN and event.button == 1:
+                if not answered:
+                    for i, button in enumerate(buttons):
+                        if button.collidepoint(event.pos):
                                 
-                                if answers[i] == correct_answer:
-                                    feedback = "Correct! This is a Peach-faced Lovebird."
-                                    score += 1
-                                else:
-                                    feedback = "Incorrect! Try again later!"
-                                answered = True
+                            if answers[i] == correct_answer:
+                                feedback = "Correct! This is a Peach-faced Lovebird."
+                                score += 1
+                            else:
+                                feedback = "Incorrect! Try again later!"
+                            answered = True
     pygame.quit()
 
 if __name__ == "__main__":
