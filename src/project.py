@@ -24,9 +24,12 @@ def main():
 
     # Parrot image
     lovebird_img = pygame.image.load("lovebird.jpg")
+    
     original_width, original_height = lovebird_img.get_size()
+    
     new_height = int(screen_height *0.42)
     new_width = int(original_width * (new_height / original_height))
+    
     lovebird_img = pygame.transform.scale(
         lovebird_img, (new_width, new_height)
     )
