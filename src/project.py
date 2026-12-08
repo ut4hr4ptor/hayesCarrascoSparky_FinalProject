@@ -54,6 +54,9 @@ def main():
         image_rect = lovebird_img.get_rect(center=(960, 420))
         screen.blit(lovebird_img, image_rect)
 
+        # Render question
+        question = answer_font.render
+
         for event in pygame.event.get():
             if event.type == pygame.QUIT:
                 running = False
