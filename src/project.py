@@ -30,6 +30,8 @@ def main():
     answers = ["Lovebird", "Conure", "Budgie"]
     correct_answer = "Lovebird"
 
+    # Buttons
+
     running = True
     while running:
         # Parrot game sequence
