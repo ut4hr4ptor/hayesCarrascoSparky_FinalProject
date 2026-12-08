@@ -50,6 +50,9 @@ def main():
         title = title_font.render("GUESS THE PARROT!", True, BLACK)
         screen.blit(title, title.get_rect(center=(960, 90)))
 
+        # Render parrot image
+        
+
         for event in pygame.event.get():
             if event.type == pygame.QUIT:
                 running = False
