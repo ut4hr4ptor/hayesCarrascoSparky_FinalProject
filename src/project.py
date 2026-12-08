@@ -67,6 +67,8 @@ def main():
             else:
                 color = BLUE
 
+            pygame.draw.rect(screen, color, button, border_radius=20)
+
         for event in pygame.event.get():
             if event.type == pygame.QUIT:
                 running = False
