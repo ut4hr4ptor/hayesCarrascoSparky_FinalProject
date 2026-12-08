@@ -42,9 +42,11 @@ def main():
     feedback = ""
 
     running = True
-    
+
     while running:
         screen.fill(WHITE)
+
+        # Render title
 
         for event in pygame.event.get():
             if event.type == pygame.QUIT:
