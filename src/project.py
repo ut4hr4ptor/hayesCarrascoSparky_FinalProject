@@ -41,6 +41,8 @@ def main():
 
     button_y = int(screen_height * 0.78)
 
+    spacing = (screen_width - (3 *button_width)) // 4
+
     score = 0
     answered = False
     feedback = ""
