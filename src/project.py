@@ -7,7 +7,7 @@ def main():
 
     # Settings
     resolution = (1920, 1080)
-    screen = pygame.display.set_mode(resolution)
+    screen = pygame.display.set_mode(resolution, pygame.FULLSCREEN)
     
     # Display colors
     WHITE = (255, 255, 255)
