@@ -55,7 +55,9 @@ def main():
         screen.blit(lovebird_img, image_rect)
 
         # Render question
-        question = answer_font.render
+        question = answer_font.render(
+            "What species of parrot is this?", True, BLACK
+        )
 
         for event in pygame.event.get():
             if event.type == pygame.QUIT:
