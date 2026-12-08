@@ -39,6 +39,8 @@ def main():
     button_width = int(screen_width * 0.24)
     button_height = int(screen_height * 0.12)
 
+    button_y = int(screen_height * 0.78)
+
     score = 0
     answered = False
     feedback = ""
