@@ -42,7 +42,7 @@ def main():
     button_width = int(screen_width * 0.24)
     button_height = int(screen_height * 0.12)
 
-    button_y = int(screen_height * 0.78)
+    button_y = int(screen_height * 0.68)
 
     spacing = (screen_width - (3 *button_width)) // 4
 
