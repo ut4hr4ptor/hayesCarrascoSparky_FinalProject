@@ -114,5 +114,5 @@ def main():
                                 answered = True
     pygame.quit()
 
-    if __name__ == "__main__":
-        main()
+if __name__ == "__main__":
+    main()
