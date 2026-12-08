@@ -7,7 +7,7 @@ def main():
 
     # Settings
     screen = pygame.display.set_mode((0, 0), pygame.FULLSCREEN)
-    screen_width, screen_height = screen.get.size()
+    screen_width, screen_height = screen.get_size()
     
     # Display colors
     WHITE = (255, 255, 255)
