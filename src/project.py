@@ -133,6 +133,10 @@ def main():
             if event.type == pygame.QUIT:
                 running = False
 
+            if event.type == pygame.KEYDOWN:
+                if event.key == pygame.K_ESCAPE:
+                    running = False
+
             if event.type == pygame.MOUSEBUTTONDOWN and event.button == 1:
                 if not answered:
                     for i, button in enumerate(buttons):
