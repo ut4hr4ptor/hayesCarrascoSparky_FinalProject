@@ -33,6 +33,9 @@ def main():
     # Buttons
     buttons = [
         pygame.Rect(160, 780, 450, 130),
+        pygame.Rect(160, 780, 450, 130),
+        pygame.Rect(160, 780, 450, 130),
+
     ]
 
     running = True
