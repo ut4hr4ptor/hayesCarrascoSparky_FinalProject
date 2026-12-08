@@ -84,6 +84,9 @@ def main():
         )
         screen.blit(score_text, (50, 40))
 
+        # Render feedback
+        
+
         for event in pygame.event.get():
             if event.type == pygame.QUIT:
                 running = False
