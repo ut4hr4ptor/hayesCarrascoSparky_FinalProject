@@ -31,6 +31,9 @@ def main():
     correct_answer = "Lovebird"
 
     # Buttons
+    buttons = [
+        pygame.Rect(160, 780, 450, 130),
+    ]
 
     running = True
     while running:
