@@ -104,6 +104,11 @@ def main():
                 if event.type == pygame.MOUSEBUTTONDOWN and event.button == 1:
                     if not answered:
                         for i, button in enumerate(buttons):
+                            if button.collidepoint(event.pos):
+                                
+                                if answers[i] == correct_answer:
+                                    feedback = "Correct! This is a Peach-faced Lovebird."
+                                    score += 1
     pygame.quit()
 
     if __name__ == "__main__":
