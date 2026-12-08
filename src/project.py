@@ -94,6 +94,8 @@ def main():
                 feedback_text.get_rect(center=(960, 970))
             )
 
+            pygame.display.flip()
+
         for event in pygame.event.get():
             if event.type == pygame.QUIT:
                 running = False
