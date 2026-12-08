@@ -69,6 +69,10 @@ def main():
 
             pygame.draw.rect(screen, color, button, border_radius=20)
 
+            answer_text = answer_font.render(
+                answers[i], True, WHITE
+            )
+
         for event in pygame.event.get():
             if event.type == pygame.QUIT:
                 running = False
