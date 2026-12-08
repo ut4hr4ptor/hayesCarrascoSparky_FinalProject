@@ -28,6 +28,7 @@ def main():
 
     # Answer choices
     answers = ["Lovebird", "Conure", "Budgie"]
+    correct_answer = "Lovebird"
 
     running = True
     while running:
