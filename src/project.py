@@ -5,7 +5,7 @@ def main():
     pygame.init()
     pygame.display.set_caption("Guess the Parrot")
 
-    # Settings
+    # Settings - detects screen size
     screen = pygame.display.set_mode((0, 0), pygame.FULLSCREEN)
     screen_width, screen_height = screen.get_size()
     
