@@ -86,7 +86,10 @@ def main():
         question = answer_font.render(
             "What species of parrot is this?", True, BLACK
         )
-        screen.blit(question, question.get_rect(center=(960, 650)))
+        screen.blit(question, question.get_rect(
+            center=(screen_width // 2, int(screen_height * 0.61))
+        )
+        )
 
         # Render answer buttons
         for i, button in enumerate(buttons):
