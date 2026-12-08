@@ -79,6 +79,9 @@ def main():
             )
 
         # Render score
+        score_text = answer_font.render(
+            f"Score: {score}", True, BLACK
+        )
 
         for event in pygame.event.get():
             if event.type == pygame.QUIT:
