@@ -22,8 +22,9 @@ def main():
     answer_font = pygame.font.SysFont("impact", 45, bold=True)
     feedback_font = pygame.font.SysFont("trebuchetms", 55)
 
-
-    lovebird_img = pygame.image.load('lovebird.jpg')
+    # Parrot image
+    lovebird_img = pygame.image.load("lovebird.jpg")
+    
     running = True
     while running:
         # Parrot game sequence
