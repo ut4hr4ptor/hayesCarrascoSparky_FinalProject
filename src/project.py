@@ -27,6 +27,7 @@ def main():
     lovebird_img = pygame.transform.scale(lovebird_img, (500, 400))
 
     # Answer choices
+    answers = ["Lovebird", "Conure", "Budgie"]
 
     running = True
     while running:
