@@ -89,6 +89,10 @@ def main():
             feedback_text = feedback_font.render(
                 feedback, True, GREEN if feedback.startswith("Correct") else RED
             )
+            screen.blit(
+                feedback_text,
+                feedback_text.get_rect(center=(960, 970))
+            )
 
         for event in pygame.event.get():
             if event.type == pygame.QUIT:
