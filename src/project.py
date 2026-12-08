@@ -16,6 +16,11 @@ def main():
     GREEN = (50, 180, 80)
     RED = (220, 60, 60)
     GRAY = (180, 180, 180)
+
+    # Text fonts
+    title_font = pygame.font.SysFont("trebuchetms", 75, bold=True)
+
+
     
     lovebird_img = pygame.image.load('lovebird.jpg')
     running = True
